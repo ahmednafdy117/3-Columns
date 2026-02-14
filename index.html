@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | 3-column preview card component</title>
+  <link ref="stylesheet" href="style.css">
+  
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    *{
+      margin:0;
+      padding: 0;
+      box-sizing: border-box;
+      font-size: 15px;
+
+    }
+    h2{
+      font-weight:700 ;
+      text-transform: uppercase;
+      color: hsl(0, 0%, 95%);
+      margin: 35px 0;
+
+    }
+    .main{
+      width: 80%;
+      position: absolute;
+      min-height: 450px;
+      border-radius: 15px;
+      overflow: hidden;
+      font-size: 0;
+      top: 50%;
+      left: 50%;
+      border-bottom-right-radius: 15px;
+      border-top-right-radius:15px ;
+      transform: translate(-50%,-50%);
+    }
+    .first,.second,.third{
+      display: inline-block;
+      width: 33%;
+      padding: 50px;
+      font-size: 15px;
+      vertical-align: top;
+      min-height: 500px;
+      color:  hsla(0, 0%, 100%, 0.75);
+    }
+
+    .first{
+    background-color:  hsl(31, 77%, 52%);
+}
+.second{
+    background-color: hsl(184, 100%, 22%);
+
+}
+.third{
+    background-color: hsl(179, 100%, 13%);
+}
+button{
+    background-color: white;
+    border: 2px solid white;
+    border-radius: 25px;
+    padding: 12px 25px;
+    margin-top: 80px;
+    cursor: pointer;
+    font-size: 15px;
+    
+}
+    .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  </style>
+</head>
+<body>
+  <div class="main">
+    <div class="first">
+      <img src="images\icon-sedans.svg" alt="first-image">
+  <h2>Sedans</h2>
+  <p>Choose a sedan for its affordability and excellent fuel economy. Ideal for cruising in the city 
+  or on your next road trip.</p>
+  <button class="btn">Learn More</button>
+</div>
+<div class="second">
+  <img src="images\icon-suvs.svg" alt="second-image">
+  <h2>SUVs</h2>
+  <p>Take an SUV for its spacious interior, power, and versatility. Perfect for your next family vacation 
+  and off-road adventures.</p>
+   <button class="btn">Learn More</button>
+</div>
+<div class="third">
+  <img src="images\icon-luxury.svg" alt="third-image">
+  <h2>Luxury</h2>
+  <p>Cruise in the best car brands without the bloated prices. Enjoy the enhanced comfort of a luxury 
+  rental and arrive in style.</p>
+   <button class="btn">Learn More</button>
+  </div>
+</div>
+  
+</body>
+</html>
